@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ydrone - Association de drone FPV. Courses, atelier et communauté.">
+    
+    <title>Ydrone - Association FPV</title>
+    
+    <link rel="preload" as="image" href="fond-small.webp" media="(max-width: 767px)" fetchpriority="high">
+    <link rel="preload" as="image" href="fond-medium.webp" media="(min-width: 768px) and (max-width: 1199px)" fetchpriority="high">
+    <link rel="preload" as="image" href="fond-large.webp" media="(min-width: 1200px)" fetchpriority="high">
+    
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
+    
+    <link rel="preload" href="style.css" as="style">
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Titan+One&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </noscript>
+    
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <picture>
+        <source media="(min-width: 1200px)" srcset="fond-large.webp">
+        <source media="(min-width: 768px)" srcset="fond-medium.webp">
+        <img src="fond-small.webp" alt="" class="fixed-bg" width="1920" height="1080" fetchpriority="high">
+    </picture>
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="#home">
+                <img src="NEW_LOGO (1) (1)-min.webp" alt="Ydrone Logo" width="150" height="50">
+            </a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">ACCUEIL</a></li>
+            <li><a href="#services">ACTIVITÉS</a></li>
+            <li><a href="#about">L'ASSO</a></li>
+            <li><a href="#faq">FAQ</a></li> <li><a href="#contact" class="btn-nav">REJOINDRE</a></li>
+        </ul>
+        
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <header id="home">
+        <div class="container hero-container-centered">
+            <div class="glass-panel hero-card-centered">
+                <h1 class="hero-title">YDRONE Association</h1>
+                <p>Rejoignez nous dans notre aventure FPV.</p>
+                <div class="hero-buttons">
+                    <a href="#services" class="btn-primary">DÉCOUVRIR</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">NOS ACTIVITÉS</h2>
+            <div class="cards-grid">
+                <div class="glass-panel card">
+                    <div class="icon-box"><i class="fas fa-gamepad"></i></div>
+                    <h3>SIMULATEUR</h3>
+                    <p>Apprenez les bases du pilotage en virtuel sans risque de casse.</p>
+                </div>
+                <div class="glass-panel card">
+                    <div class="icon-box"><i class="fas fa-screwdriver-wrench"></i></div>
+                    <h3>MONTAGE DE DRONE</h3>
+                    <p>Assemblez, soudez et configurez votre machine avec nos experts.</p>
+                </div>
+                <div class="glass-panel card">
+                    <div class="icon-box"><i class="fas fa-flag-checkered"></i></div>
+                    <h3>COURSE DE DRONE</h3>
+                    <p>Mesurez-vous aux autres pilotes sur notre circuit technique.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="glass-panel split-panel">
+                <div class="split-image">
+                    <picture>
+                        <source media="(min-width: 1200px)" srcset="about-large.webp">
+                        <source media="(min-width: 768px)" srcset="about-medium.webp">
+                        <img src="about-small.webp" alt="Notre équipe" width="500" height="500" loading="lazy">
+                    </picture>
+                </div>
+                <div class="split-content">
+                    <h2>L'ESCOUADE YDRONE</h2>
+                    <p>
+                        Fondée par des passionnés pour des passionnés. Nous ne sommes pas juste une association, nous sommes une écurie de course.
+                        <br><br>
+                        Que tu sois débutant avec un Tinywhoop ou expert en 5 pouces, ta place est sur la grille de départ.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-box"><h3>3</h3><span>Membres bureau</span></div>
+                        <div class="stat-box"><h3>8</h3><span>Équipes</span></div>
+                        <div class="stat-box"><h3>18</h3><span>Participants</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">QUESTIONS FRÉQUENTES</h2>
+            
+            <div class="glass-panel faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Faut-il avoir son propre drone ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Pas obligatoirement ! Nous avons du matériel de prêt pour les débutants sur simulateur.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Comment peut-on faire ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Vous pouvez rejoindre l'association en vous inscrivant sur notre site. Une fois inscrit, vous pouvez participer à nos sessions d'entraînement et de compétition.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Où se passent les entraînements ?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Les sessions simulateur et montage se font au campus Ynov. Les sessions de vol réel se font sur notre terrain sécurisé en périphérie.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="glass-panel contact-panel-original">
+                <h2>Prêt au décollage ?</h2>
+                <p>Retrouvez-nous sur les réseaux ou écrivez-nous.</p>
+                
+                <div class="social-links">
+                    <a href="https://www.instagram.com/ydrone.ynovparis" target="_blank" rel="noopener noreferrer" class="social-icon insta" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" class="social-icon youtube" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                    <a href="https://twitch.tv/" target="_blank" rel="noopener noreferrer" class="social-icon twitch" aria-label="Twitch"><i class="fab fa-twitch"></i></a>
+                </div>
+
+                <form class="contact-form">
+                    <div class="input-group">
+                        <input type="text" placeholder="Nom de pilote" aria-label="Nom de pilote" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" placeholder="Email" aria-label="Adresse Email" required>
+                    </div>
+                    <div class="input-group">
+                        <textarea rows="4" placeholder="Votre message..." aria-label="Votre message"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary full-width">ENVOYER</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Ydrone Corp.</p>
+        </div>
+    </footer>
+    
+</body>
+</html>
